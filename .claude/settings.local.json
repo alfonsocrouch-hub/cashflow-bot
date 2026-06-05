@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd C:\\\\Users\\\\alfon\\\\cashflow-bot; $env:PYTHONIOENCODING=\"utf-8\"; python test_sanity.py 2>&1)",
+      "PowerShell(Remove-Item *)",
+      "PowerShell(winget *)",
+      "PowerShell(Start-Sleep -Seconds 30; $gitPath = \"C:\\\\Program Files\\\\Git\\\\cmd\\\\git.exe\"; if \\(Test-Path $gitPath\\) { & $gitPath --version } else { \"Git still installing...\" })",
+      "PowerShell(Start-Sleep -Seconds 60; $gitPath = \"C:\\\\Program Files\\\\Git\\\\cmd\\\\git.exe\"; if \\(Test-Path $gitPath\\) { & $gitPath --version } else { \"Git still installing...\" })",
+      "PowerShell(gh *)"
+    ]
+  }
+}
